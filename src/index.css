@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-violet: #b026ff;
+  --color-neon-cyan: #00f3ff;
+  --color-neon-magenta: #ff00ff;
+  --color-ios-blue: #007aff;
+  --color-cosmic-bg: #050510;
+  --color-glass-border: rgba(255, 255, 255, 0.1);
+  --color-glass-bg: rgba(255, 255, 255, 0.05);
+  --color-glass-frosted: rgba(255, 255, 255, 0.1);
+
+  --font-orbitron: "Orbitron", sans-serif;
+  --font-inter: "Inter", sans-serif;
+}
+
+:root {
+  font-family: var(--font-inter);
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: var(--color-cosmic-bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-color: var(--color-cosmic-bg);
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-cosmic-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-neon-violet);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-neon-magenta);
+}
+
+/* Utility classes for glows if needed, though tailwind basic utilities might suffice */
+.glow-text {
+  text-shadow: 0 0 10px var(--color-neon-violet), 0 0 20px var(--color-neon-violet);
+}
+
+.glow-box {
+  box-shadow: 0 0 15px var(--color-neon-violet);
+}
